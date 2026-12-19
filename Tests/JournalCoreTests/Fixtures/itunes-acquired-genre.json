@@ -1,0 +1,41 @@
+{
+ "resultCount": 2,
+ "results": [
+  {
+   "wrapperType": "podcastEpisode",
+   "kind": "podcast-episode",
+   "trackId": 1000428067450,
+   "trackName": "Tesla",
+   "collectionName": "Acquired",
+   "releaseDate": "2018-07-17T04:40:56Z",
+   "artworkUrl160": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/160x160bb.jpg",
+   "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/600x600bb.jpg",
+   "trackViewUrl": "https://podcasts.apple.com/us/podcast/tesla/id1050462261?i=1000428067450&uo=4",
+   "trackTimeMillis": 7045000,
+   "genres": [
+    {
+     "name": "Technology",
+     "id": "1318"
+    }
+   ]
+  },
+  {
+   "wrapperType": "podcastEpisode",
+   "kind": "podcast-episode",
+   "trackId": 1000730326283,
+   "trackName": "Google Part III: The AI Company",
+   "collectionName": "Acquired",
+   "releaseDate": "2025-10-06T01:35:54Z",
+   "artworkUrl160": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/d4/eb/77d4eb2e-a30c-44f5-2cca-383d10a86df8/mza_1526797956128173393.jpg/160x160bb.jpg",
+   "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/d4/eb/77d4eb2e-a30c-44f5-2cca-383d10a86df8/mza_1526797956128173393.jpg/600x600bb.jpg",
+   "trackViewUrl": "https://podcasts.apple.com/us/podcast/google-part-iii-the-ai-company/id1050462261?i=1000730326283&uo=4",
+   "trackTimeMillis": 14165000,
+   "genres": [
+    {
+     "name": "Technology",
+     "id": "1318"
+    }
+   ]
+  }
+ ]
+}

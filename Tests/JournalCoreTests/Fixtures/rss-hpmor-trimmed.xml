@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- generator="podbean/5.5" -->
+<rss version="2.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:spotify="http://www.spotify.com/ns/rss"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0"
+    xmlns:media="http://search.yahoo.com/mrss/">
+
+<channel>
+    <title>Harry Potter and The Methods of Rationality Audiobook</title>
+    <atom:link href="https://feed.podbean.com/voraces/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://voraces.podbean.com</link>
+    
+    <pubDate>Tue, 17 Dec 2024 21:23:41 +0000</pubDate>
+    <generator>https://podbean.com/?v=5.5</generator>
+    <language>en</language>
+        <copyright>Copyright 2022 All rights reserved Jack Voraces</copyright>
+    <category>Fiction</category>
+    <ttl>1440</ttl>
+    <itunes:type>serial</itunes:type>
+          
+        <itunes:author>Jack Voraces</itunes:author>
+	<itunes:category text="Fiction">
+		<itunes:category text="Science Fiction" />
+		<itunes:category text="Comedy Fiction" />
+	</itunes:category>
+    <itunes:owner>
+        <itunes:name>Jack Voraces</itunes:name>
+            </itunes:owner>
+    	<itunes:block>No</itunes:block>
+	<itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://pbcdn1.podbean.com/imglogo/image-logo/4927577/HPMOR_carrot_small7x1jk.jpg" />
+    <image>
+        <url>https://pbcdn1.podbean.com/imglogo/image-logo/4927577/HPMOR_carrot_small7x1jk.jpg</url>
+        <title>Harry Potter and The Methods of Rationality Audiobook</title>
+        <link>https://voraces.podbean.com</link>
+        <width>144</width>
+        <height>144</height>
+    </image>
+    <item>
+        <title>Chapter 1: A Day of Very Low Probability</title>
+        <itunes:title>Chapter 1: A Day of Very Low Probability</itunes:title>
+        <link>https://voraces.podbean.com/e/chapter-1-a-day-of-very-low-probability/</link>
+                    <comments>https://voraces.podbean.com/e/chapter-1-a-day-of-very-low-probability/#comments</comments>        <pubDate>Sat, 21 Aug 2021 20:36:05 +0100</pubDate>
+        <guid isPermaLink="false">voraces.podbean.com/d6d93ecf-057b-30b1-b61b-1248f6f36a73</guid>
+                                    
+                                                            
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/gcqsdk/HPMOR_1_mixdown9j27p.mp3" length="34045955" type="audio/mpeg"/>
+        
+        <itunes:author>Jack Voraces</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>1418</itunes:duration>
+                <itunes:episode>1</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
+<item>
+        <title>Chapter 2: Everything I Believe Is False</title>
+        <itunes:title>Chapter 2: Everything I Believe Is False</itunes:title>
+        <link>https://voraces.podbean.com/e/chapter-2-everything-i-believe-is-false-1629574651/</link>
+                    <comments>https://voraces.podbean.com/e/chapter-2-everything-i-believe-is-false-1629574651/#comments</comments>        <pubDate>Sat, 21 Aug 2021 20:37:31 +0100</pubDate>
+        <guid isPermaLink="false">voraces.podbean.com/19b6f82f-2a19-351e-87a5-c58b47435f43</guid>
+                                    
+                                                            
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/uxgzvh/HPMOR_2_mixdownalwj7.mp3" length="20278963" type="audio/mpeg"/>
+        
+        <itunes:author>Jack Voraces</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>844</itunes:duration>
+                <itunes:episode>2</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
+<item>
+        <title>Chapter 3: Comparing Reality To Its Alternatives</title>
+        <itunes:title>Chapter 3: Comparing Reality To Its Alternatives</itunes:title>
+        <link>https://voraces.podbean.com/e/chapter-3-comparing-reality-to-its-alternatives-1629574764/</link>
+                    <comments>https://voraces.podbean.com/e/chapter-3-comparing-reality-to-its-alternatives-1629574764/#comments</comments>        <pubDate>Sat, 21 Aug 2021 20:39:24 +0100</pubDate>
+        <guid isPermaLink="false">voraces.podbean.com/d55bdd8f-7814-3e84-a47e-563032578360</guid>
+                                    
+                                                            
+                                    
+        <enclosure url="https://mcdn.podbean.com/mf/web/2byscb/HPMOR_3_mixdownbpwg4.mp3" length="25156747" type="audio/mpeg"/>
+        
+        <itunes:author>Jack Voraces</itunes:author>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:duration>1047</itunes:duration>
+                <itunes:episode>3</itunes:episode>
+        <itunes:episodeType>full</itunes:episodeType>
+            </item>
+</channel>
+</rss>

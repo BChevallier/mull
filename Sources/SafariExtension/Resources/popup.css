@@ -1,0 +1,79 @@
+/* The app's dark tokens (Sources/App/Theme.swift), same names. */
+@font-face { font-family: "Instrument Sans"; src: url("fonts/InstrumentSans.ttf"); font-weight: 400 700; }
+@font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Regular.ttf"); }
+@font-face { font-family: "Instrument Serif"; src: url("fonts/InstrumentSerif-Italic.ttf"); font-style: italic; }
+
+:root {
+  --background: #16120E;
+  --surface: #201A15;
+  --raised: #2A221B;
+  --line: #352B22;
+  --ink: #F1E8DA;
+  --muted: #A39684;
+  --faint: #6F6457;
+  --gold: #E8C07A;
+  --on-gold: #16120E;
+  --book: #D9A85B;
+  --podcastEpisode: #A08AD8;
+  --video: #DB7D66;
+  --article: #72B892;
+  --film: #6AA6D6;
+  --series: #E07FA6;
+  --hold: 0.7s;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; width: 380px; max-height: 600px; overflow-y: auto;
+  background: var(--background); color: var(--ink);
+  font: 14px/1.4 "Instrument Sans", -apple-system, sans-serif;
+}
+main { padding: 18px 18px 14px; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.status { color: var(--muted); margin: 8px 0; }
+
+.header { display: flex; gap: 12px; align-items: flex-start; }
+.cover { width: 54px; height: 54px; border-radius: 8px; object-fit: cover; flex: none; background: var(--raised); }
+.meta { color: var(--muted); font-size: 12px; }
+/* Reads as the meta text beside it: no menu arrow, no box. */
+.meta .type { -webkit-appearance: none; appearance: none; background: none; border: 0; padding: 0; margin: 0; color: inherit; font: inherit; cursor: pointer; }
+.title { font-weight: 700; font-size: 17px; line-height: 1.2; margin: 2px 0 0; }
+.place { display: flex; gap: 8px; margin-top: 8px; }
+.place-field { display: flex; align-items: center; gap: 4px; background: var(--raised); border-radius: 8px; padding: 4px 8px; color: var(--muted); font-weight: 600; font-size: 13px; }
+.place-field input { width: 3.2em; background: none; border: 0; color: var(--ink); font: inherit; font-weight: 400; outline: none; }
+.known { color: var(--gold); font-size: 12px; margin-top: 10px; }
+
+.stars { display: flex; gap: 6px; margin: 16px 0 4px; }
+.stars button { font-size: 20px; color: var(--raised); line-height: 1; }
+.stars button.on { color: var(--gold); }
+
+.group { margin-top: 16px; }
+.heading { color: var(--muted); font-weight: 600; font-size: 13px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.heading input { width: 100%; background: none; border: 0; color: var(--muted); font: inherit; outline: none; }
+.field { display: flex; align-items: flex-start; gap: 6px; border-bottom: 1px solid var(--line); }
+.field textarea {
+  flex: 1; resize: none; overflow: hidden; min-height: 36px; padding: 9px 0;
+  background: none; border: 0; outline: none; color: var(--ink); font: 15px/1.4 inherit;
+  font-family: inherit;
+}
+.field textarea::placeholder { color: var(--faint); }
+.add { color: var(--muted); font-size: 13px; margin-top: 8px; }
+.add::before { content: "+  "; }
+
+/* The ×: empty things go with a click, things with content need a 0.7 s hold. */
+.remove { position: relative; width: 24px; height: 24px; margin-top: 7px; color: var(--faint); flex: none; font-size: 12px; }
+.remove::after {
+  content: ""; position: absolute; inset: 2px; border-radius: 50%;
+  background: conic-gradient(var(--gold) var(--fill, 0%), transparent 0);
+  -webkit-mask: radial-gradient(circle, transparent 8px, #000 8.5px);
+  mask: radial-gradient(circle, transparent 8px, #000 8.5px);
+}
+.remove.holding { --fill: 100%; transition: --fill var(--hold) linear; }
+@property --fill { syntax: "<percentage>"; inherits: false; initial-value: 0%; }
+
+.footer { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
+.footer .note { color: var(--faint); font-size: 12px; flex: 1; }
+.save { background: var(--gold); color: var(--on-gold); font-weight: 600; padding: 7px 16px; border-radius: 999px; }
+.save:disabled { opacity: 0.5; cursor: default; }
+.open { color: var(--muted); font-size: 13px; }

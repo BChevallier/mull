@@ -1,0 +1,51 @@
+{
+ "resultCount": 3,
+ "results": [
+  {
+   "kind": "ebook",
+   "trackId": 1555116300,
+   "trackName": "Seed Money",
+   "artistName": "Bartow J. Elmore",
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication115/v4/8e/63/a1/8e63a14f-3bb2-3493-1a34-008ba2f17822/9781324002055.jpg/100x100bb.jpg",
+   "trackViewUrl": "https://books.apple.com/us/book/seed-money/id1555116300?uo=4",
+   "releaseDate": "2021-10-12T07:00:00Z",
+   "genres": [
+    "Business & Personal Finance",
+    "Books",
+    "Science & Nature",
+    "Agriculture",
+    "Economics",
+    "Industries & Professions"
+   ]
+  },
+  {
+   "kind": "ebook",
+   "trackId": 1141067054,
+   "trackName": "Seed Money - The Law of Tenfold Return and How it Works",
+   "artistName": "John Hoshor",
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication32/v4/d7/b7/f6/d7b7f639-f0c9-f3a3-0f2b-be778f9f7934/9788822827210.jpg/100x100bb.jpg",
+   "trackViewUrl": "https://books.apple.com/us/book/seed-money-the-law-of-tenfold-return-and-how-it-works/id1141067054?uo=4",
+   "releaseDate": "2016-08-01T07:00:00Z",
+   "genres": [
+    "Personal Finance",
+    "Books",
+    "Business & Personal Finance"
+   ]
+  },
+  {
+   "kind": "ebook",
+   "trackId": 6811482356,
+   "trackName": "Seed Money",
+   "artistName": "Dr. S. Ahmad",
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/ee/90/ab/ee90ab2f-5a88-8d85-bedb-9dbc131e5a66/0004421229.jpg/100x100bb.jpg",
+   "trackViewUrl": "https://books.apple.com/us/book/seed-money/id6811482356?uo=4",
+   "releaseDate": "2026-09-12T07:00:00Z",
+   "genres": [
+    "Small Business & Entrepreneurship",
+    "Books",
+    "Business & Personal Finance",
+    "Management & Leadership"
+   ]
+  }
+ ]
+}

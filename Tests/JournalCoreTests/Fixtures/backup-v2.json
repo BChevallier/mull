@@ -1,0 +1,66 @@
+{
+  "items" : [
+    {
+      "coverPage" : "https:\/\/openlibrary.org\/works\/OL1W",
+      "coverURL" : "https:\/\/covers.openlibrary.org\/b\/id\/1-L.jpg",
+      "creator" : "Stefan Zweig",
+      "durationMinutes" : 132,
+      "externalID" : "openlibrary:\/works\/OL1W",
+      "fields" : [
+        {
+          "answer" : "Isolation sharpens, then breaks.",
+          "id" : "7A65D5FA-DBE3-4F6B-B613-77A10822E8F7",
+          "kind" : "takeaway"
+        },
+        {
+          "answer" : "",
+          "id" : "24DFCE24-1859-4AB3-967C-CED10F0ED72E",
+          "kind" : "takeaway"
+        },
+        {
+          "answer" : "",
+          "id" : "EC24E6CA-4DDA-4CAE-9683-5E5A13DB30E9",
+          "kind" : "connection"
+        },
+        {
+          "answer" : "",
+          "id" : "9A94318E-A8FC-4147-B9A4-D2B01652F65D",
+          "kind" : "review"
+        }
+      ],
+      "id" : "44B4A4E6-8B71-4A3D-8145-97870CA0FF11",
+      "isInProgress" : false,
+      "isStopped" : false,
+      "lengthTypedByHand" : false,
+      "loggedAt" : 821692800,
+      "mediaType" : "book",
+      "rating" : 4,
+      "sessions" : [
+
+      ],
+      "sourceURL" : "https:\/\/openlibrary.org\/works\/OL1W",
+      "tags" : [
+
+      ],
+      "title" : "Schachnovelle"
+    }
+  ],
+  "mediaColours" : {
+    "article" : 7518354,
+    "book" : 14264411,
+    "film" : 6989526,
+    "podcastEpisode" : 10521304,
+    "series" : 14712742,
+    "video" : 14384486
+  },
+  "templates" : {
+
+  },
+  "version" : 2,
+  "voiceNotes" : [
+    {
+      "name" : "Stefan Zweig",
+      "text" : "Clear and humane."
+    }
+  ]
+}

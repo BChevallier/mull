@@ -1,0 +1,88 @@
+{
+    "numFound": 21,
+    "start": 0,
+    "numFoundExact": true,
+    "num_found": 21,
+    "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+    "q": "Schachnovelle Zweig",
+    "offset": null,
+    "docs": [
+        {
+            "author_name": [
+                "Stefan Zweig"
+            ],
+            "cover_i": 5548285,
+            "first_publish_year": 1943,
+            "key": "/works/OL28429W",
+            "number_of_pages_median": 88,
+            "title": "Schachnovelle"
+        },
+        {
+            "author_name": [
+                "Andrea Boll"
+            ],
+            "cover_i": 1012218,
+            "first_publish_year": 2002,
+            "key": "/works/OL9069632W",
+            "number_of_pages_median": 48,
+            "title": "Stefan Zweig"
+        },
+        {
+            "author_name": [
+                "Stefan Zweig"
+            ],
+            "cover_i": 8384249,
+            "first_publish_year": 1942,
+            "key": "/works/OL19070206W",
+            "number_of_pages_median": 103,
+            "title": "Schachnovelle"
+        },
+        {
+            "author_name": [
+                "Reiner Poppe"
+            ],
+            "cover_i": 11339850,
+            "first_publish_year": 1990,
+            "key": "/works/OL2255942W",
+            "number_of_pages_median": 108,
+            "title": "Stefan Zweig, Schachnovelle"
+        },
+        {
+            "author_name": [
+                "A. Zweig"
+            ],
+            "first_publish_year": 1962,
+            "key": "/works/OL8584719W",
+            "title": "Schachnovelle"
+        },
+        {
+            "author_name": [
+                "Margit Dirscherl",
+                "Laura Sch\u00fctz"
+            ],
+            "first_publish_year": 2019,
+            "key": "/works/OL32367178W",
+            "number_of_pages_median": 168,
+            "title": "Schachnovelle"
+        },
+        {
+            "author_name": [
+                "Reiner Poppe"
+            ],
+            "first_publish_year": 1988,
+            "key": "/works/OL2255941W",
+            "title": "Stefan Zweig"
+        },
+        {
+            "author_name": [
+                "Stefan Zweig",
+                "Aina Oksala",
+                "K.J. Gummerus (yhti\u00f6)"
+            ],
+            "first_publish_year": 1951,
+            "key": "/works/OL46322701W",
+            "number_of_pages_median": 83,
+            "title": "Shakkitarina"
+        }
+    ]
+}

@@ -1,0 +1,2241 @@
+{
+ "about": "What a reasonable person expects each collection to hold (2 Dec 2026). Each entry lists accepted titles (aliases: translations, other editions' titles). required: must be there, in this order for ordered kinds. optional: honest grey zones, neither missing nor extra. Episode kinds list a sample and a minimum count.",
+ "cases": [
+  {
+   "query": "sally rooney",
+   "kind": "author",
+   "title": "Sally Rooney",
+   "required": [
+    [
+     "Conversations with Friends"
+    ],
+    [
+     "Normal People"
+    ],
+    [
+     "Beautiful World, Where Are You"
+    ],
+    [
+     "Intermezzo"
+    ]
+   ],
+   "optional": [
+    [
+     "Mr Salary"
+    ]
+   ]
+  },
+  {
+   "query": "george orwell",
+   "kind": "author",
+   "title": "George Orwell",
+   "required": [
+    [
+     "Down and Out in Paris and London"
+    ],
+    [
+     "Burmese Days"
+    ],
+    [
+     "A Clergyman's Daughter"
+    ],
+    [
+     "Keep the Aspidistra Flying"
+    ],
+    [
+     "The Road to Wigan Pier"
+    ],
+    [
+     "Homage to Catalonia"
+    ],
+    [
+     "Coming Up for Air"
+    ],
+    [
+     "Animal Farm"
+    ],
+    [
+     "Nineteen Eighty-Four",
+     "1984"
+    ]
+   ],
+   "optional": [
+    [
+     "Inside the Whale",
+     "Inside the Whale and Other Essays"
+    ],
+    [
+     "The Lion and the Unicorn",
+     "The Lion and the Unicorn: Socialism and the English Genius"
+    ],
+    [
+     "Shooting an Elephant",
+     "Shooting an Elephant and Other Essays"
+    ],
+    [
+     "Such, Such Were the Joys"
+    ],
+    [
+     "Critical Essays"
+    ],
+    [
+     "England Your England"
+    ],
+    [
+     "Politics and the English Language"
+    ],
+    [
+     "Why I Write"
+    ],
+    [
+     "Notes on Nationalism"
+    ],
+    [
+     "A Hanging"
+    ],
+    [
+     "Decline of the English Murder"
+    ],
+    [
+     "Orwell: The Essays"
+    ],
+    [
+     "The Spike"
+    ],
+    [
+     "Looking Back on the Spanish War"
+    ]
+   ]
+  },
+  {
+   "query": "yuval noah harari",
+   "kind": "author",
+   "title": "Yuval Noah Harari",
+   "required": [
+    [
+     "Sapiens",
+     "Sapiens: A Brief History of Humankind"
+    ],
+    [
+     "Homo Deus",
+     "Homo Deus: A Brief History of Tomorrow"
+    ],
+    [
+     "21 Lessons for the 21st Century"
+    ],
+    [
+     "Nexus",
+     "Nexus: A Brief History of Information Networks from the Stone Age to AI"
+    ]
+   ],
+   "optional": [
+    [
+     "Sapiens: A Graphic History"
+    ],
+    [
+     "Unstoppable Us"
+    ],
+    [
+     "Renaissance Military Memoirs"
+    ],
+    [
+     "Special Operations in the Age of Chivalry"
+    ],
+    [
+     "The Ultimate Experience"
+    ],
+    [
+     "Yuval Noah Harari: What explains the rise of humans?"
+    ]
+   ]
+  },
+  {
+   "query": "andy weir",
+   "kind": "author",
+   "title": "Andy Weir",
+   "required": [
+    [
+     "The Martian"
+    ],
+    [
+     "Artemis"
+    ],
+    [
+     "Project Hail Mary"
+    ]
+   ],
+   "optional": [
+    [
+     "The Egg"
+    ],
+    [
+     "Cheshire Crossing"
+    ],
+    [
+     "Zhek"
+    ]
+   ]
+  },
+  {
+   "query": "albert camus",
+   "kind": "author",
+   "title": "Albert Camus",
+   "required": [
+    [
+     "The Stranger",
+     "The Outsider",
+     "L'Étranger"
+    ],
+    [
+     "The Myth of Sisyphus",
+     "Le Mythe de Sisyphe"
+    ],
+    [
+     "The Plague",
+     "La Peste"
+    ],
+    [
+     "The Rebel",
+     "L'Homme révolté"
+    ],
+    [
+     "The Fall",
+     "La Chute"
+    ],
+    [
+     "Exile and the Kingdom",
+     "L'Exil et le Royaume"
+    ],
+    [
+     "A Happy Death",
+     "La Mort heureuse"
+    ],
+    [
+     "The First Man",
+     "Le Premier Homme"
+    ]
+   ],
+   "optional": [
+    [
+     "Caligula"
+    ],
+    [
+     "The Misunderstanding",
+     "Le Malentendu"
+    ],
+    [
+     "The Just Assassins",
+     "Les Justes",
+     "The Just"
+    ],
+    [
+     "The State of Siege",
+     "L'État de siège",
+     "State of Siege"
+    ],
+    [
+     "Nuptials",
+     "Noces"
+    ],
+    [
+     "Betwixt and Between",
+     "L'Envers et l'Endroit",
+     "The Wrong Side and the Right Side"
+    ],
+    [
+     "Summer",
+     "L'Été"
+    ],
+    [
+     "Notebooks",
+     "Carnets"
+    ],
+    [
+     "Letters to a German Friend",
+     "Lettres à un ami allemand"
+    ],
+    [
+     "Reflections on the Guillotine",
+     "Réflexions sur la guillotine"
+    ],
+    [
+     "Neither Victims nor Executioners",
+     "Ni victimes ni bourreaux"
+    ],
+    [
+     "Actuelles"
+    ],
+    [
+     "The Possessed",
+     "Les Possédés"
+    ],
+    [
+     "Requiem for a Nun",
+     "Requiem pour une nonne"
+    ],
+    [
+     "The Guest",
+     "L'Hôte"
+    ],
+    [
+     "The Adulterous Woman",
+     "La Femme adultère"
+    ],
+    [
+     "The Renegade",
+     "Le Renégat"
+    ],
+    [
+     "Christian Metaphysics and Neoplatonism"
+    ],
+    [
+     "Youthful Writings"
+    ],
+    [
+     "Create Dangerously"
+    ],
+    [
+     "Révolte dans les Asturies"
+    ],
+    [
+     "Algerian Chronicles",
+     "Chroniques algériennes"
+    ],
+    [
+     "Discours de Suède",
+     "Speech of Acceptance upon the Award of the Nobel Prize"
+    ],
+    [
+     "Mon Cher Amour"
+    ],
+    [
+     "La Postérité du soleil"
+    ],
+    [
+     "Albert Camus, María Casares. Correspondence (1944-1959)",
+     "Correspondance"
+    ]
+   ]
+  },
+  {
+   "query": "fyodor dostoevsky",
+   "kind": "author",
+   "title": "Fyodor Dostoevsky",
+   "required": [
+    [
+     "Poor Folk",
+     "Poor People"
+    ],
+    [
+     "The Double"
+    ],
+    [
+     "Netochka Nezvanova"
+    ],
+    [
+     "White Nights"
+    ],
+    [
+     "Humiliated and Insulted",
+     "The Insulted and Humiliated",
+     "The Insulted and Injured"
+    ],
+    [
+     "The House of the Dead",
+     "Notes from the House of the Dead",
+     "Notes from a Dead House"
+    ],
+    [
+     "Notes from Underground"
+    ],
+    [
+     "Crime and Punishment"
+    ],
+    [
+     "The Gambler"
+    ],
+    [
+     "The Idiot"
+    ],
+    [
+     "The Eternal Husband"
+    ],
+    [
+     "Demons",
+     "The Possessed",
+     "Devils"
+    ],
+    [
+     "The Adolescent",
+     "The Raw Youth",
+     "A Raw Youth"
+    ],
+    [
+     "The Brothers Karamazov"
+    ]
+   ],
+   "optional": [
+    [
+     "Uncle's Dream"
+    ],
+    [
+     "The Village of Stepanchikovo",
+     "The Friend of the Family"
+    ],
+    [
+     "Winter Notes on Summer Impressions"
+    ],
+    [
+     "A Writer's Diary",
+     "A Writer's Diary"
+    ],
+    [
+     "A Gentle Creature",
+     "The Meek One",
+     "A Gentle Spirit"
+    ],
+    [
+     "The Dream of a Ridiculous Man"
+    ],
+    [
+     "The Crocodile"
+    ],
+    [
+     "Mr. Prokharchin"
+    ],
+    [
+     "The Landlady"
+    ],
+    [
+     "A Weak Heart"
+    ],
+    [
+     "An Honest Thief"
+    ],
+    [
+     "A Christmas Tree and a Wedding"
+    ],
+    [
+     "Bobok"
+    ],
+    [
+     "A Nasty Story",
+     "A Nasty Anecdote",
+     "Bad Anecdote"
+    ],
+    [
+     "Polzunkov"
+    ],
+    [
+     "A Little Hero"
+    ],
+    [
+     "The Heavenly Christmas Tree",
+     "The Beggar Boy at Christ's Christmas Tree"
+    ],
+    [
+     "The Peasant Marey"
+    ],
+    [
+     "Novel in Nine Letters"
+    ],
+    [
+     "Another Man's Wife and a Husband Under the Bed"
+    ],
+    [
+     "Pushkin Speech"
+    ],
+    [
+     "The Grand Inquisitor"
+    ],
+    [
+     "Mr. Prokharchin"
+    ],
+    [
+     "Faint Heart"
+    ],
+    [
+     "Vlas"
+    ],
+    [
+     "Uncle's Dream"
+    ],
+    [
+     "Notes of a Writer"
+    ],
+    [
+     "The Meek One"
+    ],
+    [
+     "Another Man's Wife and the Husband under the Bed"
+    ]
+   ]
+  },
+  {
+   "query": "stefan zweig",
+   "kind": "author",
+   "title": "Stefan Zweig",
+   "required": [
+    [
+     "Burning Secret",
+     "Brennendes Geheimnis"
+    ],
+    [
+     "Fear",
+     "Angst"
+    ],
+    [
+     "Amok"
+    ],
+    [
+     "Letter from an Unknown Woman",
+     "Brief einer Unbekannten"
+    ],
+    [
+     "Twenty-Four Hours in the Life of a Woman",
+     "Vierundzwanzig Stunden aus dem Leben einer Frau"
+    ],
+    [
+     "Confusion",
+     "Verwirrung der Gefühle",
+     "Confusion of Feelings"
+    ],
+    [
+     "Decisive Moments in History",
+     "Sternstunden der Menschheit",
+     "Shooting Stars",
+     "The Tide of Fortune"
+    ],
+    [
+     "Joseph Fouché",
+     "Fouché",
+     "Joseph Fouche"
+    ],
+    [
+     "Marie Antoinette"
+    ],
+    [
+     "Erasmus",
+     "Erasmus of Rotterdam",
+     "Triumph und Tragik des Erasmus von Rotterdam"
+    ],
+    [
+     "Mary Queen of Scots",
+     "Mary Stuart",
+     "Maria Stuart"
+    ],
+    [
+     "Magellan",
+     "Magellan: Der Mann und seine Tat",
+     "Conqueror of the Seas"
+    ],
+    [
+     "Beware of Pity",
+     "Ungeduld des Herzens"
+    ],
+    [
+     "The World of Yesterday",
+     "Die Welt von Gestern"
+    ],
+    [
+     "Chess Story",
+     "The Royal Game",
+     "Schachnovelle",
+     "Chess"
+    ],
+    [
+     "The Post-Office Girl",
+     "Rausch der Verwandlung"
+    ]
+   ],
+   "optional": [
+    [
+     "Montaigne"
+    ],
+    [
+     "Balzac"
+    ],
+    [
+     "Brazil: Land of the Future",
+     "Brasilien. Ein Land der Zukunft",
+     "Brazil, Land of the Future"
+    ],
+    [
+     "Castellio gegen Calvin",
+     "The Right to Heresy",
+     "Castellio against Calvin"
+    ],
+    [
+     "Three Masters",
+     "Drei Meister"
+    ],
+    [
+     "The Struggle with the Daemon",
+     "Der Kampf mit dem Dämon"
+    ],
+    [
+     "Adepts in Self-Portraiture",
+     "Drei Dichter ihres Lebens"
+    ],
+    [
+     "Moonbeam Alley",
+     "Die Mondscheingasse"
+    ],
+    [
+     "The Invisible Collection",
+     "Die unsichtbare Sammlung"
+    ],
+    [
+     "Buchmendel",
+     "Mendel the Bibliophile"
+    ],
+    [
+     "Jeremiah",
+     "Jeremias"
+    ],
+    [
+     "Volpone"
+    ],
+    [
+     "Amerigo"
+    ],
+    [
+     "Clarissa"
+    ],
+    [
+     "Mental Healers",
+     "Die Heilung durch den Geist"
+    ],
+    [
+     "Romain Rolland"
+    ],
+    [
+     "Emile Verhaeren",
+     "Émile Verhaeren"
+    ],
+    [
+     "Marceline Desbordes-Valmore"
+    ],
+    [
+     "Erstes Erlebnis",
+     "First Experience"
+    ],
+    [
+     "Amok and Other Stories"
+    ],
+    [
+     "Episode am Genfer See",
+     "Episode at Lake Geneva"
+    ],
+    [
+     "Leporella"
+    ],
+    [
+     "Die Gouvernante",
+     "The Governess"
+    ],
+    [
+     "Der Zwang",
+     "Compulsion"
+    ],
+    [
+     "Unvermutete Bekanntschaft mit einem Handwerk"
+    ],
+    [
+     "Der Amokläufer"
+    ],
+    [
+     "Kaleidoskop"
+    ],
+    [
+     "Die Hochzeit von Lyon"
+    ],
+    [
+     "Die Legende der dritten Taube"
+    ],
+    [
+     "Rahel rechtet mit Gott"
+    ],
+    [
+     "Die Augen des ewigen Bruders",
+     "The Eyes of the Eternal Brother",
+     "Virata"
+    ],
+    [
+     "Der begrabene Leuchter",
+     "The Buried Candelabrum"
+    ],
+    [
+     "Ein Gewissen gegen die Gewalt"
+    ],
+    [
+     "Das Lamm des Armen"
+    ],
+    [
+     "Tersites"
+    ],
+    [
+     "Das Haus am Meer"
+    ],
+    [
+     "Der verwandelte Komödiant"
+    ],
+    [
+     "Silberne Saiten"
+    ],
+    [
+     "Die frühen Kränze"
+    ],
+    [
+     "Die Liebe der Erika Ewald"
+    ],
+    [
+     "Verwirrung der Gefühle"
+    ],
+    [
+     "Sternstunden der Menschheit"
+    ],
+    [
+     "Joseph Fouché"
+    ],
+    [
+     "Begegnungen mit Menschen, Büchern, Städten"
+    ],
+    [
+     "Zeit und Welt"
+    ],
+    [
+     "Länder, Städte, Landschaften"
+    ],
+    [
+     "Fragment einer Novelle"
+    ],
+    [
+     "Wondrak"
+    ],
+    [
+     "Untergang eines Herzens",
+     "Downfall of the Heart",
+     "Destruction of a Heart"
+    ],
+    [
+     "Phantastische Nacht",
+     "Fantastic Night"
+    ],
+    [
+     "Die Frau und die Landschaft"
+    ],
+    [
+     "Geschichte in der Dämmerung",
+     "A Story Told in Twilight"
+    ],
+    [
+     "Sommernovellette"
+    ],
+    [
+     "Die spät bezahlte Schuld"
+    ],
+    [
+     "Ein Verbummelter"
+    ],
+    [
+     "Im Schnee"
+    ],
+    [
+     "Scharlach"
+    ],
+    [
+     "Praterfrühling"
+    ],
+    [
+     "Das Kreuz"
+    ],
+    [
+     "Die Wanderung"
+    ],
+    [
+     "Der Stern über dem Walde"
+    ],
+    [
+     "Die Hochzeit von Lyon"
+    ],
+    [
+     "Widerstand der Wirklichkeit",
+     "Journey into the Past",
+     "Die Reise in die Vergangenheit"
+    ],
+    [
+     "Schachnovelle"
+    ],
+    [
+     "Nietzsche"
+    ],
+    [
+     "Los ojos del hermano eterno"
+    ],
+    [
+     "Kaleidoskop",
+     "Calidoscopio",
+     "Kaleidoscope"
+    ]
+   ]
+  },
+  {
+   "query": "brandon sanderson",
+   "kind": "author",
+   "title": "Brandon Sanderson",
+   "required": [
+    [
+     "Elantris"
+    ],
+    [
+     "Mistborn: The Final Empire",
+     "The Final Empire",
+     "Mistborn"
+    ],
+    [
+     "Alcatraz Versus the Evil Librarians",
+     "Alcatraz vs. the Evil Librarians"
+    ],
+    [
+     "The Well of Ascension"
+    ],
+    [
+     "The Hero of Ages"
+    ],
+    [
+     "Alcatraz Versus the Scrivener's Bones",
+     "The Scrivener's Bones"
+    ],
+    [
+     "Warbreaker"
+    ],
+    [
+     "Alcatraz Versus the Knights of Crystallia",
+     "The Knights of Crystallia"
+    ],
+    [
+     "The Way of Kings"
+    ],
+    [
+     "Alcatraz Versus the Shattered Lens",
+     "The Shattered Lens"
+    ],
+    [
+     "The Alloy of Law"
+    ],
+    [
+     "The Emperor's Soul"
+    ],
+    [
+     "Steelheart"
+    ],
+    [
+     "The Rithmatist"
+    ],
+    [
+     "Words of Radiance"
+    ],
+    [
+     "Firefight"
+    ],
+    [
+     "Shadows of Self"
+    ],
+    [
+     "Calamity"
+    ],
+    [
+     "The Bands of Mourning"
+    ],
+    [
+     "Alcatraz Versus the Dark Talent",
+     "The Dark Talent"
+    ],
+    [
+     "Oathbringer"
+    ],
+    [
+     "Skyward"
+    ],
+    [
+     "Starsight"
+    ],
+    [
+     "Rhythm of War"
+    ],
+    [
+     "Cytonic"
+    ],
+    [
+     "Bastille Versus the Evil Librarians",
+     "Bastille vs. the Evil Librarians"
+    ],
+    [
+     "The Lost Metal"
+    ],
+    [
+     "Tress of the Emerald Sea"
+    ],
+    [
+     "The Frugal Wizard's Handbook for Surviving Medieval England"
+    ],
+    [
+     "Defiant"
+    ],
+    [
+     "Yumi and the Nightmare Painter"
+    ],
+    [
+     "The Sunlit Man"
+    ],
+    [
+     "Wind and Truth"
+    ],
+    [
+     "Isles of the Emberdark"
+    ]
+   ],
+   "optional": [
+    [
+     "Edgedancer"
+    ],
+    [
+     "Dawnshard"
+    ],
+    [
+     "Arcanum Unbounded",
+     "Arcanum Unbounded: The Cosmere Collection"
+    ],
+    [
+     "Legion"
+    ],
+    [
+     "Legion: Skin Deep",
+     "Skin Deep"
+    ],
+    [
+     "Legion: Lies of the Beholder",
+     "Lies of the Beholder"
+    ],
+    [
+     "Legion: The Many Lives of Stephen Leeds",
+     "The Many Lives of Stephen Leeds"
+    ],
+    [
+     "Snapshot"
+    ],
+    [
+     "Mitosis"
+    ],
+    [
+     "Perfect State"
+    ],
+    [
+     "Shadows for Silence in the Forests of Hell"
+    ],
+    [
+     "Sixth of the Dusk"
+    ],
+    [
+     "The Hope of Elantris"
+    ],
+    [
+     "Mistborn: Secret History",
+     "Secret History"
+    ],
+    [
+     "Infinity Blade: Awakening"
+    ],
+    [
+     "Infinity Blade: Redemption"
+    ],
+    [
+     "White Sand"
+    ],
+    [
+     "Dark One"
+    ],
+    [
+     "The Gathering Storm"
+    ],
+    [
+     "Towers of Midnight"
+    ],
+    [
+     "A Memory of Light"
+    ],
+    [
+     "The Eleventh Metal"
+    ],
+    [
+     "Allomancer Jak and the Pits of Eltania"
+    ],
+    [
+     "Skyward Flight"
+    ],
+    [
+     "The Original"
+    ],
+    [
+     "Children of the Nameless"
+    ],
+    [
+     "Firstborn"
+    ],
+    [
+     "Defending Elysium"
+    ],
+    [
+     "Lux"
+    ],
+    [
+     "Dreamer"
+    ],
+    [
+     "Moment Zero"
+    ],
+    [
+     "Sunreach"
+    ],
+    [
+     "ReDawn"
+    ],
+    [
+     "Evershore"
+    ],
+    [
+     "The Way of Kings Prime"
+    ],
+    [
+     "Mistborn Adventure Game"
+    ],
+    [
+     "Words of Radiance (Part One)"
+    ],
+    [
+     "Mitosis"
+    ],
+    [
+     "Elantris: Tenth Anniversary"
+    ],
+    [
+     "Warbreaker Annotations"
+    ],
+    [
+     "The Stormlight Archive"
+    ],
+    [
+     "Hero of Ages"
+    ],
+    [
+     "The Wheel of Time"
+    ],
+    [
+     "Mistborn Trilogy"
+    ],
+    [
+     "Wax and Wayne"
+    ],
+    [
+     "The Reckoners"
+    ],
+    [
+     "Alcatraz Versus the Evil Librarians (series)"
+    ],
+    [
+     "Firstborn and Defending Elysium"
+    ],
+    [
+     "The Rithmatist 2",
+     "The Aztlanian"
+    ],
+    [
+     "Elantris 2"
+    ],
+    [
+     "Hidden Cosmere Story"
+    ],
+    [
+     "Emberdark"
+    ],
+    [
+     "Moment Zero"
+    ],
+    [
+     "The Hope of Elantris"
+    ],
+    [
+     "Kingdom of the Wicked"
+    ],
+    [
+     "Long Fall"
+    ],
+    [
+     "Sixth of the Dusk"
+    ],
+    [
+     "Blightfall"
+    ],
+    [
+     "Songs of the Dead"
+    ],
+    [
+     "The Fires of December"
+    ],
+    [
+     "Tailored Realities"
+    ],
+    [
+     "Shadows Beneath"
+    ],
+    [
+     "Elsecaller and King Lopen the First of Alethkar"
+    ],
+    [
+     "The Most Boring Book Ever"
+    ]
+   ]
+  },
+  {
+   "query": "christopher nolan",
+   "kind": "director",
+   "title": "Christopher Nolan",
+   "required": [
+    [
+     "Following"
+    ],
+    [
+     "Memento"
+    ],
+    [
+     "Insomnia"
+    ],
+    [
+     "Batman Begins"
+    ],
+    [
+     "The Prestige"
+    ],
+    [
+     "The Dark Knight"
+    ],
+    [
+     "Inception"
+    ],
+    [
+     "The Dark Knight Rises"
+    ],
+    [
+     "Interstellar"
+    ],
+    [
+     "Dunkirk"
+    ],
+    [
+     "Tenet"
+    ],
+    [
+     "Oppenheimer"
+    ],
+    [
+     "The Odyssey"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "greta gerwig",
+   "kind": "director",
+   "title": "Greta Gerwig",
+   "required": [
+    [
+     "Lady Bird"
+    ],
+    [
+     "Little Women"
+    ],
+    [
+     "Barbie"
+    ]
+   ],
+   "optional": [
+    [
+     "Nights and Weekends"
+    ],
+    [
+     "Narnia: The Magician's Nephew",
+     "Narnia"
+    ]
+   ]
+  },
+  {
+   "query": "denis villeneuve",
+   "kind": "director",
+   "title": "Denis Villeneuve",
+   "required": [
+    [
+     "August 32nd on Earth",
+     "Un 32 août sur terre"
+    ],
+    [
+     "Maelström"
+    ],
+    [
+     "Polytechnique"
+    ],
+    [
+     "Incendies"
+    ],
+    [
+     "Prisoners"
+    ],
+    [
+     "Enemy"
+    ],
+    [
+     "Sicario"
+    ],
+    [
+     "Arrival"
+    ],
+    [
+     "Blade Runner 2049"
+    ],
+    [
+     "Dune",
+     "Dune: Part One"
+    ],
+    [
+     "Dune: Part Two"
+    ]
+   ],
+   "optional": [
+    [
+     "Dune: Part Three"
+    ],
+    [
+     "Cosmos"
+    ],
+    [
+     "Next Floor"
+    ],
+    [
+     "120 Seconds to Get Elected"
+    ]
+   ]
+  },
+  {
+   "query": "hayao miyazaki",
+   "kind": "director",
+   "title": "Hayao Miyazaki",
+   "required": [
+    [
+     "The Castle of Cagliostro",
+     "Lupin III: The Castle of Cagliostro"
+    ],
+    [
+     "Nausicaä of the Valley of the Wind",
+     "Nausicaa of the Valley of the Wind"
+    ],
+    [
+     "Castle in the Sky",
+     "Laputa: Castle in the Sky"
+    ],
+    [
+     "My Neighbor Totoro"
+    ],
+    [
+     "Kiki's Delivery Service"
+    ],
+    [
+     "Porco Rosso"
+    ],
+    [
+     "Princess Mononoke"
+    ],
+    [
+     "Spirited Away"
+    ],
+    [
+     "Howl's Moving Castle"
+    ],
+    [
+     "Ponyo",
+     "Ponyo on the Cliff by the Sea"
+    ],
+    [
+     "The Wind Rises"
+    ],
+    [
+     "The Boy and the Heron"
+    ]
+   ],
+   "optional": [
+    [
+     "On Your Mark"
+    ],
+    [
+     "Boro the Caterpillar"
+    ],
+    [
+     "Panda! Go, Panda!"
+    ],
+    [
+     "Future Boy Conan"
+    ],
+    [
+     "Sherlock Hound"
+    ]
+   ]
+  },
+  {
+   "query": "céline sciamma",
+   "kind": "director",
+   "title": "Céline Sciamma",
+   "required": [
+    [
+     "Water Lilies",
+     "Naissance des pieuvres"
+    ],
+    [
+     "Tomboy"
+    ],
+    [
+     "Girlhood",
+     "Bande de filles"
+    ],
+    [
+     "Portrait of a Lady on Fire",
+     "Portrait de la jeune fille en feu"
+    ],
+    [
+     "Petite Maman"
+    ]
+   ],
+   "optional": [
+    [
+     "Pauline"
+    ]
+   ]
+  },
+  {
+   "query": "harry potter",
+   "kind": "bookSeries",
+   "title": "Harry Potter",
+   "medium": "book",
+   "required": [
+    [
+     "Harry Potter and the Philosopher's Stone",
+     "Harry Potter and the Sorcerer's Stone"
+    ],
+    [
+     "Harry Potter and the Chamber of Secrets"
+    ],
+    [
+     "Harry Potter and the Prisoner of Azkaban"
+    ],
+    [
+     "Harry Potter and the Goblet of Fire"
+    ],
+    [
+     "Harry Potter and the Order of the Phoenix"
+    ],
+    [
+     "Harry Potter and the Half-Blood Prince"
+    ],
+    [
+     "Harry Potter and the Deathly Hallows"
+    ]
+   ],
+   "optional": [
+    [
+     "Harry Potter and the Cursed Child"
+    ]
+   ]
+  },
+  {
+   "query": "the lord of the rings",
+   "kind": "bookSeries",
+   "title": "The Lord of the Rings",
+   "medium": "book",
+   "required": [
+    [
+     "The Fellowship of the Ring"
+    ],
+    [
+     "The Two Towers"
+    ],
+    [
+     "The Return of the King"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "the hunger games",
+   "kind": "bookSeries",
+   "title": "The Hunger Games",
+   "medium": "book",
+   "required": [
+    [
+     "The Hunger Games"
+    ],
+    [
+     "Catching Fire"
+    ],
+    [
+     "Mockingjay"
+    ],
+    [
+     "The Ballad of Songbirds and Snakes"
+    ],
+    [
+     "Sunrise on the Reaping"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "the stormlight archive",
+   "kind": "bookSeries",
+   "title": "The Stormlight Archive",
+   "required": [
+    [
+     "The Way of Kings"
+    ],
+    [
+     "Words of Radiance"
+    ],
+    [
+     "Edgedancer"
+    ],
+    [
+     "Oathbringer"
+    ],
+    [
+     "Dawnshard"
+    ],
+    [
+     "Rhythm of War"
+    ],
+    [
+     "Wind and Truth"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "mistborn",
+   "kind": "bookSeries",
+   "title": "Mistborn",
+   "required": [
+    [
+     "The Final Empire",
+     "Mistborn: The Final Empire"
+    ],
+    [
+     "The Well of Ascension"
+    ],
+    [
+     "The Hero of Ages"
+    ],
+    [
+     "The Alloy of Law"
+    ],
+    [
+     "Shadows of Self"
+    ],
+    [
+     "The Bands of Mourning"
+    ],
+    [
+     "The Lost Metal"
+    ]
+   ],
+   "optional": [
+    [
+     "Mistborn: Secret History",
+     "Secret History"
+    ],
+    [
+     "The Eleventh Metal"
+    ],
+    [
+     "Allomancer Jak and the Pits of Eltania"
+    ]
+   ]
+  },
+  {
+   "query": "a song of ice and fire",
+   "kind": "bookSeries",
+   "title": "A Song of Ice and Fire",
+   "required": [
+    [
+     "A Game of Thrones"
+    ],
+    [
+     "A Clash of Kings"
+    ],
+    [
+     "A Storm of Swords"
+    ],
+    [
+     "A Feast for Crows"
+    ],
+    [
+     "A Dance with Dragons"
+    ]
+   ],
+   "optional": [
+    [
+     "The Winds of Winter"
+    ],
+    [
+     "A Dream of Spring"
+    ]
+   ]
+  },
+  {
+   "query": "remembrance of earth's past",
+   "kind": "bookSeries",
+   "title": "Remembrance of Earth's Past",
+   "required": [
+    [
+     "The Three-Body Problem"
+    ],
+    [
+     "The Dark Forest"
+    ],
+    [
+     "Death's End"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "dune",
+   "kind": "bookSeries",
+   "title": "Dune",
+   "required": [
+    [
+     "Dune"
+    ],
+    [
+     "Dune Messiah"
+    ],
+    [
+     "Children of Dune"
+    ],
+    [
+     "God Emperor of Dune"
+    ],
+    [
+     "Heretics of Dune"
+    ],
+    [
+     "Chapterhouse: Dune",
+     "Chapterhouse Dune"
+    ]
+   ],
+   "optional": [],
+   "medium": "book"
+  },
+  {
+   "query": "the lord of the rings",
+   "kind": "filmSeries",
+   "title": "The Lord of the Rings",
+   "medium": "film",
+   "required": [
+    [
+     "The Lord of the Rings: The Fellowship of the Ring"
+    ],
+    [
+     "The Lord of the Rings: The Two Towers"
+    ],
+    [
+     "The Lord of the Rings: The Return of the King"
+    ]
+   ],
+   "optional": [
+    [
+     "The Lord of the Rings: The War of the Rohirrim"
+    ]
+   ]
+  },
+  {
+   "query": "the godfather",
+   "kind": "filmSeries",
+   "title": "The Godfather",
+   "medium": "film",
+   "required": [
+    [
+     "The Godfather"
+    ],
+    [
+     "The Godfather Part II",
+     "The Godfather: Part II"
+    ],
+    [
+     "The Godfather Part III",
+     "The Godfather: Part III",
+     "The Godfather Coda: The Death of Michael Corleone"
+    ]
+   ],
+   "optional": [
+    [
+     "The Godfather Coda: The Death of Michael Corleone"
+    ]
+   ]
+  },
+  {
+   "query": "toy story",
+   "kind": "filmSeries",
+   "title": "Toy Story",
+   "medium": "film",
+   "required": [
+    [
+     "Toy Story"
+    ],
+    [
+     "Toy Story 2"
+    ],
+    [
+     "Toy Story 3"
+    ],
+    [
+     "Toy Story 4"
+    ],
+    [
+     "Toy Story 5"
+    ]
+   ],
+   "optional": [
+    [
+     "Lightyear"
+    ],
+    [
+     "Buzz Lightyear of Star Command: The Adventure Begins"
+    ]
+   ]
+  },
+  {
+   "query": "back to the future",
+   "kind": "filmSeries",
+   "title": "Back to the Future",
+   "medium": "film",
+   "required": [
+    [
+     "Back to the Future"
+    ],
+    [
+     "Back to the Future Part II"
+    ],
+    [
+     "Back to the Future Part III"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "mission impossible",
+   "kind": "filmSeries",
+   "title": "Mission: Impossible",
+   "medium": "film",
+   "required": [
+    [
+     "Mission: Impossible"
+    ],
+    [
+     "Mission: Impossible 2",
+     "Mission: Impossible II",
+     "M:I-2"
+    ],
+    [
+     "Mission: Impossible III"
+    ],
+    [
+     "Mission: Impossible – Ghost Protocol",
+     "Mission: Impossible - Ghost Protocol"
+    ],
+    [
+     "Mission: Impossible – Rogue Nation",
+     "Mission: Impossible - Rogue Nation"
+    ],
+    [
+     "Mission: Impossible – Fallout",
+     "Mission: Impossible - Fallout"
+    ],
+    [
+     "Mission: Impossible – Dead Reckoning Part One",
+     "Mission: Impossible - Dead Reckoning Part One",
+     "Mission: Impossible – Dead Reckoning"
+    ],
+    [
+     "Mission: Impossible – The Final Reckoning",
+     "Mission: Impossible - The Final Reckoning",
+     "Mission: Impossible – Dead Reckoning Part Two"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "breaking bad",
+   "kind": "series",
+   "title": "Breaking Bad",
+   "minCount": 62,
+   "maxCount": 62,
+   "required": [
+    [
+     "Pilot"
+    ],
+    [
+     "Ozymandias"
+    ],
+    [
+     "Felina"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "fleabag",
+   "kind": "series",
+   "title": "Fleabag",
+   "minCount": 12,
+   "maxCount": 12,
+   "required": [],
+   "optional": []
+  },
+  {
+   "query": "chernobyl",
+   "kind": "series",
+   "title": "Chernobyl",
+   "minCount": 5,
+   "maxCount": 5,
+   "required": [
+    [
+     "1:23:45"
+    ],
+    [
+     "Please Remain Calm"
+    ],
+    [
+     "Open Wide, O Earth"
+    ],
+    [
+     "The Happiness of All Mankind"
+    ],
+    [
+     "Vichnaya Pamyat"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "acquired",
+   "kind": "podcast",
+   "title": "Acquired",
+   "minCount": 200,
+   "required": [
+    [
+     "Costco"
+    ],
+    [
+     "Hermès"
+    ],
+    [
+     "Visa"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "lex fridman podcast",
+   "kind": "podcast",
+   "title": "Lex Fridman Podcast",
+   "minCount": 450,
+   "required": [],
+   "optional": []
+  },
+  {
+   "query": "the rest is history",
+   "kind": "podcast",
+   "title": "The Rest Is History",
+   "minCount": 400,
+   "required": [],
+   "optional": []
+  },
+  {
+   "query": "kazuo ishiguro",
+   "kind": "author",
+   "title": "Kazuo Ishiguro",
+   "required": [
+    [
+     "A Pale View of Hills"
+    ],
+    [
+     "An Artist of the Floating World"
+    ],
+    [
+     "The Remains of the Day"
+    ],
+    [
+     "The Unconsoled"
+    ],
+    [
+     "When We Were Orphans"
+    ],
+    [
+     "Never Let Me Go"
+    ],
+    [
+     "Nocturnes",
+     "Nocturnes: Five Stories of Music and Nightfall"
+    ],
+    [
+     "The Buried Giant"
+    ],
+    [
+     "Klara and the Sun"
+    ]
+   ],
+   "optional": [
+    [
+     "My Twentieth Century Evening and Other Small Breakthroughs"
+    ],
+    [
+     "The Summer We Crossed Europe in the Rain"
+    ],
+    [
+     "Crooner"
+    ]
+   ]
+  },
+  {
+   "query": "ted chiang",
+   "kind": "author",
+   "title": "Ted Chiang",
+   "required": [
+    [
+     "Stories of Your Life and Others",
+     "Arrival"
+    ],
+    [
+     "Exhalation: Stories"
+    ]
+   ],
+   "optional": [
+    [
+     "The Lifecycle of Software Objects"
+    ],
+    [
+     "The Merchant and the Alchemist's Gate"
+    ]
+   ]
+  },
+  {
+   "query": "jane austen",
+   "kind": "author",
+   "title": "Jane Austen",
+   "required": [
+    [
+     "Sense and Sensibility"
+    ],
+    [
+     "Pride and Prejudice"
+    ],
+    [
+     "Mansfield Park"
+    ],
+    [
+     "Emma"
+    ],
+    [
+     "Northanger Abbey"
+    ],
+    [
+     "Persuasion"
+    ]
+   ],
+   "optional": [
+    [
+     "Lady Susan"
+    ],
+    [
+     "The Watsons"
+    ],
+    [
+     "Sanditon"
+    ],
+    [
+     "Love and Freindship",
+     "Love and Friendship"
+    ],
+    [
+     "The History of England"
+    ],
+    [
+     "The Beautifull Cassandra"
+    ],
+    [
+     "Juvenilia"
+    ],
+    [
+     "Plan of a Novel"
+    ],
+    [
+     "Catharine",
+     "Catharine, or the Bower"
+    ],
+    [
+     "Jack and Alice"
+    ],
+    [
+     "Lesley Castle"
+    ],
+    [
+     "Henry and Eliza"
+    ],
+    [
+     "Frederic & Elfrida"
+    ],
+    [
+     "Edgar & Emma"
+    ],
+    [
+     "The Three Sisters"
+    ],
+    [
+     "Evelyn"
+    ],
+    [
+     "Volume the First"
+    ],
+    [
+     "Volume the Second"
+    ],
+    [
+     "Volume the Third"
+    ],
+    [
+     "Letters"
+    ],
+    [
+     "Jane Austen's Letters"
+    ]
+   ]
+  },
+  {
+   "query": "michael lewis",
+   "kind": "author",
+   "title": "Michael Lewis",
+   "required": [
+    [
+     "Liar's Poker"
+    ],
+    [
+     "The Money Culture"
+    ],
+    [
+     "The New New Thing"
+    ],
+    [
+     "Next: The Future Just Happened",
+     "Next"
+    ],
+    [
+     "Moneyball",
+     "Moneyball: The Art of Winning an Unfair Game"
+    ],
+    [
+     "The Blind Side",
+     "The Blind Side: Evolution of a Game"
+    ],
+    [
+     "Home Game",
+     "Home Game: An Accidental Guide to Fatherhood"
+    ],
+    [
+     "The Big Short",
+     "The Big Short: Inside the Doomsday Machine"
+    ],
+    [
+     "Boomerang",
+     "Boomerang: Travels in the New Third World"
+    ],
+    [
+     "Flash Boys",
+     "Flash Boys: A Wall Street Revolt"
+    ],
+    [
+     "The Undoing Project",
+     "The Undoing Project: A Friendship That Changed Our Minds"
+    ],
+    [
+     "The Fifth Risk"
+    ],
+    [
+     "The Premonition",
+     "The Premonition: A Pandemic Story"
+    ],
+    [
+     "Going Infinite",
+     "Going Infinite: The Rise and Fall of a New Tycoon"
+    ]
+   ],
+   "optional": [
+    [
+     "Pacific Rift"
+    ],
+    [
+     "Trail Fever",
+     "Losers",
+     "Losers: The Road to Everyplace but the White House"
+    ],
+    [
+     "Coach",
+     "Coach: Lessons on the Game of Life"
+    ],
+    [
+     "Panic",
+     "Panic: The Story of Modern Financial Insanity"
+    ],
+    [
+     "Who Is Government?"
+    ],
+    [
+     "The Real Price of Everything"
+    ]
+   ]
+  },
+  {
+   "query": "haruki murakami",
+   "kind": "author",
+   "title": "Haruki Murakami",
+   "required": [
+    [
+     "Hear the Wind Sing"
+    ],
+    [
+     "Pinball, 1973"
+    ],
+    [
+     "A Wild Sheep Chase"
+    ],
+    [
+     "Hard-Boiled Wonderland and the End of the World"
+    ],
+    [
+     "Norwegian Wood"
+    ],
+    [
+     "Dance Dance Dance"
+    ],
+    [
+     "South of the Border, West of the Sun"
+    ],
+    [
+     "The Wind-Up Bird Chronicle"
+    ],
+    [
+     "Sputnik Sweetheart"
+    ],
+    [
+     "Kafka on the Shore"
+    ],
+    [
+     "After Dark"
+    ],
+    [
+     "1Q84"
+    ],
+    [
+     "Colorless Tsukuru Tazaki and His Years of Pilgrimage"
+    ],
+    [
+     "Killing Commendatore"
+    ],
+    [
+     "The City and Its Uncertain Walls"
+    ],
+    [
+     "The Elephant Vanishes"
+    ],
+    [
+     "After the Quake"
+    ],
+    [
+     "Blind Willow, Sleeping Woman"
+    ],
+    [
+     "Men Without Women"
+    ],
+    [
+     "First Person Singular"
+    ],
+    [
+     "Underground"
+    ],
+    [
+     "What I Talk About When I Talk About Running"
+    ],
+    [
+     "Novelist as a Vocation"
+    ]
+   ],
+   "optional": [
+    [
+     "The Strange Library"
+    ],
+    [
+     "Wind/Pinball"
+    ],
+    [
+     "Absolutely on Music"
+    ],
+    [
+     "Desire"
+    ],
+    [
+     "Birthday Girl"
+    ],
+    [
+     "The Second Bakery Attack"
+    ],
+    [
+     "Tony Takitani"
+    ],
+    [
+     "Abandoning a Cat"
+    ],
+    [
+     "Portrait in Jazz"
+    ],
+    [
+     "Sleep"
+    ],
+    [
+     "Firefly"
+    ],
+    [
+     "Murakami T"
+    ],
+    [
+     "Barn Burning"
+    ],
+    [
+     "The Elephant Vanishes (short story)"
+    ],
+    [
+     "Dead Heat"
+    ],
+    [
+     "Haruki Murakami Goes to Meet Hayao Kawai"
+    ],
+    [
+     "Super-Frog Saves Tokyo"
+    ],
+    [
+     "Ermordung des Commendatore"
+    ],
+    [
+     "Rat Trilogy"
+    ],
+    [
+     "The Rat Trilogy"
+    ],
+    [
+     "A Wild Sheep Chase (trilogy)"
+    ],
+    [
+     "Samsa in Love"
+    ],
+    [
+     "Kino"
+    ],
+    [
+     "Scheherazade"
+    ],
+    [
+     "Drive My Car"
+    ],
+    [
+     "Yesterday"
+    ],
+    [
+     "The Year of Spaghetti"
+    ],
+    [
+     "Honey Pie"
+    ],
+    [
+     "On Seeing the 100% Perfect Girl One Beautiful April Morning"
+    ],
+    [
+     "Weird Sheep Chase"
+    ],
+    [
+     "Confessions of a Shinagawa Monkey"
+    ],
+    [
+     "Cream"
+    ],
+    [
+     "With the Beatles"
+    ]
+   ]
+  },
+  {
+   "query": "hardcore history",
+   "kind": "podcast",
+   "title": "Dan Carlin's Hardcore History",
+   "minCount": 10,
+   "required": [
+    [
+     "Show 74 - Mania for Subjugation IV"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "serial",
+   "kind": "podcast",
+   "title": "Serial",
+   "minCount": 20,
+   "mustNotContain": [
+    "METRO"
+   ],
+   "required": [
+    [
+     "Serial S01 - Ep. 1: The Alibi"
+    ]
+   ],
+   "optional": []
+  },
+  {
+   "query": "huberman lab",
+   "kind": "podcast",
+   "title": "Huberman Lab",
+   "minCount": 200,
+   "required": [],
+   "optional": []
+  },
+  {
+   "query": "99% invisible",
+   "kind": "podcast",
+   "title": "99% Invisible",
+   "minCount": 500,
+   "required": [],
+   "optional": []
+  },
+  {
+   "query": "the daily",
+   "kind": "podcast",
+   "title": "The Daily",
+   "minCount": 30,
+   "required": [],
+   "optional": []
+  }
+ ]
+}

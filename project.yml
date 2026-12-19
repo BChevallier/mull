@@ -1,0 +1,149 @@
+name: Mull
+options:
+  bundleIdPrefix: eu.knightheaven
+  deploymentTarget:
+    iOS: "26.0"
+    macOS: "26.0"
+  developmentLanguage: en
+# Team ID and App Group for every target (Config/Team.xcconfig, gitignored, holds the team).
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+targets:
+  Mull:
+    type: application
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - path: Sources/App
+        excludes: [Info.plist]
+    dependencies:
+      - target: JournalCore
+      - target: SafariExtension
+        destinationFilters: [macOS]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(MULL_BUNDLE_ID)
+        # The mull:// links (Safari's "Open in app"); merged with the generated plist.
+        INFOPLIST_FILE: Sources/App/Info.plist
+        # Mac only: App Sandbox (required by the Mac App Store), network, user-picked files and
+        # bookmarks, and the App Group shared with the Safari extension (MULL_APP_GROUP).
+        # scripts/check-entitlements.py guards the list.
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": $(MULL_MAC_ENTITLEMENTS_$(MULL_ICLOUD))
+        # iPhone: none. Without its own file, automatic signing sends the Mac App Group to Apple, which iOS rejects.
+        # With MULL_ICLOUD = YES (Config/Signing.xcconfig), the *-iCloud files: CloudKit and push.
+        "CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]": $(MULL_IOS_ENTITLEMENTS_$(MULL_ICLOUD))
+        # Multiplatform: macOS bundles keep frameworks in Contents/Frameworks, not next to the binary.
+        "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]": "$(inherited) @executable_path/../Frameworks"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: mull
+        # Mac App Store primary category (a Mac-only key). The secondary one, Productivity, and
+        # the iPhone categories are chosen in App Store Connect. scripts/check-privacy.py guards it.
+        "INFOPLIST_KEY_LSApplicationCategoryType[sdk=macosx*]": public.app-category.entertainment
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        # Export compliance: only exempt encryption (system HTTPS; SHA-256 for cache file names).
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+  SafariExtension:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: Sources/SafariExtension
+        excludes: [Resources, Info.plist, SafariExtension.entitlements]
+      - path: Sources/SafariExtension/Resources/manifest.json
+        buildPhase: resources
+      - path: Sources/SafariExtension/Resources/popup.html
+        buildPhase: resources
+      - path: Sources/SafariExtension/Resources/popup.js
+        buildPhase: resources
+      - path: Sources/SafariExtension/Resources/popup.css
+        buildPhase: resources
+      - path: Sources/SafariExtension/Resources/_locales
+        type: folder
+        buildPhase: resources
+      - path: Sources/SafariExtension/Resources/images
+        type: folder
+        buildPhase: resources
+      - path: Sources/SafariExtension/Resources/fonts
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - target: JournalCore
+        embed: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(MULL_BUNDLE_ID).SafariExtension
+        INFOPLIST_FILE: Sources/SafariExtension/Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: mull
+        CODE_SIGN_ENTITLEMENTS: Sources/SafariExtension/SafariExtension.entitlements
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        # The framework sits in the app's Contents/Frameworks, four levels up from the binary.
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks"
+        SKIP_INSTALL: YES
+  JournalCore:
+    type: framework
+    supportedDestinations: [iOS, macOS]
+    sources: [Sources/JournalCore]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(MULL_BUNDLE_ID).JournalCore
+        GENERATE_INFOPLIST_FILE: YES
+  JournalCoreTests:
+    type: bundle.unit-test
+    supportedDestinations: [iOS, macOS]
+    sources: [Tests/JournalCoreTests]
+    dependencies:
+      - target: JournalCore
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: $(MULL_BUNDLE_ID).JournalCoreTests
+  MullTests:
+    type: bundle.unit-test
+    supportedDestinations: [iOS, macOS]
+    sources: [Tests/MullTests]
+    dependencies:
+      - target: Mull
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: $(MULL_BUNDLE_ID).Tests
+        # Multiplatform: the macOS app bundle has a different layout than iOS.
+        "TEST_HOST[sdk=macosx*]": "$(BUILT_PRODUCTS_DIR)/Mull.app/Contents/MacOS/Mull"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  MullUITests:
+    type: bundle.ui-testing
+    supportedDestinations: [iOS]
+    sources: [Tests/MullUITests]
+    dependencies:
+      - target: Mull
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: $(MULL_BUNDLE_ID).UITests
+        TEST_TARGET_NAME: Mull
+schemes:
+  Mull:
+    build:
+      targets:
+        Mull: all
+        MullTests: [test]
+        JournalCoreTests: [test]
+    test:
+      targets: [JournalCoreTests, MullTests]
+  UITour:
+    build:
+      targets:
+        Mull: all
+        MullUITests: [test]
+    test:
+      targets: [MullUITests]

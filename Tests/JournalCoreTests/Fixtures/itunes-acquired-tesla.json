@@ -1,0 +1,83 @@
+{
+  "resultCount": 6,
+  "results": [
+    {
+      "wrapperType": "podcastEpisode",
+      "kind": "podcast-episode",
+      "trackId": 1000428067450,
+      "trackName": "Tesla",
+      "collectionName": "Acquired",
+      "collectionId": 1050462261,
+      "releaseDate": "2018-07-17T04:40:56Z",
+      "trackTimeMillis": 7045000,
+      "artworkUrl160": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/160x160bb.jpg",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/600x600bb.jpg",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/tesla/id1050462261?i=1000428067450&uo=4"
+    },
+    {
+      "wrapperType": "podcastEpisode",
+      "kind": "podcast-episode",
+      "trackId": 1000730326283,
+      "trackName": "Google Part III: The AI Company",
+      "collectionName": "Acquired",
+      "collectionId": 1050462261,
+      "releaseDate": "2025-10-06T01:35:54Z",
+      "trackTimeMillis": 14165000,
+      "artworkUrl160": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/d4/eb/77d4eb2e-a30c-44f5-2cca-383d10a86df8/mza_1526797956128173393.jpg/160x160bb.jpg",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/77/d4/eb/77d4eb2e-a30c-44f5-2cca-383d10a86df8/mza_1526797956128173393.jpg/600x600bb.jpg",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/google-part-iii-the-ai-company/id1050462261?i=1000730326283&uo=4"
+    },
+    {
+      "wrapperType": "podcastEpisode",
+      "kind": "podcast-episode",
+      "trackId": 1000475834356,
+      "trackName": "SpaceX",
+      "collectionName": "Acquired",
+      "collectionId": 1050462261,
+      "releaseDate": "2020-05-26T14:07:00Z",
+      "trackTimeMillis": 9462000,
+      "artworkUrl160": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/160x160bb.jpg",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/600x600bb.jpg",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/spacex/id1050462261?i=1000475834356&uo=4"
+    },
+    {
+      "wrapperType": "podcastEpisode",
+      "kind": "podcast-episode",
+      "trackId": 1000737786747,
+      "trackName": "3 LA Restaurants Make Eater’s Best New Restaurants, Bay Cities’ Fall From Grace, Recipe Brain Rot, and Eric Greenspan’s Tesla Diner U-Turn. Plus Recent Meals at Wilde’s and Camphor.",
+      "collectionName": "Acquired Taste Food Podcasts",
+      "collectionId": 1667175207,
+      "releaseDate": "2025-11-21T13:00:00Z",
+      "trackTimeMillis": 3780000,
+      "artworkUrl160": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/de/28/c3/de28c3fa-d740-8344-6461-1176341a8c61/mza_11308027056961210751.jpg/160x160bb.jpg",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/de/28/c3/de28c3fa-d740-8344-6461-1176341a8c61/mza_11308027056961210751.jpg/600x600bb.jpg",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/3-la-restaurants-make-eaters-best-new-restaurants-bay/id1667175207?i=1000737786747&uo=4"
+    },
+    {
+      "wrapperType": "podcastEpisode",
+      "kind": "podcast-episode",
+      "trackId": 1000796746862,
+      "trackName": "Replit Drops Anthropic, Amazon’s Bee AI & Tesla’s “Flying” Roadster",
+      "collectionName": "Acquired AI",
+      "collectionId": 1725551771,
+      "releaseDate": "2026-10-17T00:37:01Z",
+      "trackTimeMillis": 876000,
+      "artworkUrl160": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/75/bf/26/75bf2611-81fd-91cb-1cc4-7171b0a64a2c/mza_747147935767592088.jpeg/160x160bb.jpg",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/75/bf/26/75bf2611-81fd-91cb-1cc4-7171b0a64a2c/mza_747147935767592088.jpeg/600x600bb.jpg",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/replit-drops-anthropic-amazons-bee-ai-teslas-flying/id1725551771?i=1000796746862&uo=4"
+    },
+    {
+      "wrapperType": "podcastEpisode",
+      "kind": "podcast-episode",
+      "trackId": 1000777224610,
+      "trackName": "\"F* Tradition\": The TikTok Review That Sparked an LA Food War. Plus, Eric Greenspan on the Tesla Diner, Luxury Buffets Are So Back & Everyone Has Diarrhea",
+      "collectionName": "Acquired Taste Food Podcasts",
+      "collectionId": 1667175207,
+      "releaseDate": "2026-07-17T14:04:48Z",
+      "trackTimeMillis": 3928000,
+      "artworkUrl160": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9f/4c/d4/9f4cd446-9a2d-ada2-7b00-daab5b8158fb/mza_4321437439313067410.jpg/160x160bb.jpg",
+      "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9f/4c/d4/9f4cd446-9a2d-ada2-7b00-daab5b8158fb/mza_4321437439313067410.jpg/600x600bb.jpg",
+      "trackViewUrl": "https://podcasts.apple.com/us/podcast/f-tradition-the-tiktok-review-that-sparked-an-la/id1667175207?i=1000777224610&uo=4"
+    }
+  ]
+}

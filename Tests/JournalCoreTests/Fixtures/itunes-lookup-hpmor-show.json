@@ -1,0 +1,47 @@
+{
+    "resultCount": 1,
+    "results": [
+        {
+            "wrapperType": "track",
+            "kind": "podcast",
+            "collectionId": 1465181848,
+            "trackId": 1465181848,
+            "artistName": "Jack Voraces",
+            "collectionName": "Harry Potter and The Methods of Rationality Audiobook",
+            "trackName": "Harry Potter and The Methods of Rationality Audiobook",
+            "collectionCensoredName": "Harry Potter and The Methods of Rationality Audiobook",
+            "trackCensoredName": "Harry Potter and The Methods of Rationality Audiobook",
+            "collectionViewUrl": "https://podcasts.apple.com/us/podcast/harry-potter-and-the-methods-of-rationality-audiobook/id1465181848?uo=4",
+            "feedUrl": "https://feed.podbean.com/voraces/feed.xml",
+            "trackViewUrl": "https://podcasts.apple.com/us/podcast/harry-potter-and-the-methods-of-rationality-audiobook/id1465181848?uo=4",
+            "artworkUrl30": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/69/05/47/69054727-a4c6-cab6-961b-2cf5582ff031/mza_6775398164239740457.jpg/30x30bb.jpg",
+            "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/69/05/47/69054727-a4c6-cab6-961b-2cf5582ff031/mza_6775398164239740457.jpg/60x60bb.jpg",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/69/05/47/69054727-a4c6-cab6-961b-2cf5582ff031/mza_6775398164239740457.jpg/100x100bb.jpg",
+            "collectionPrice": 0.0,
+            "trackPrice": 0.0,
+            "collectionHdPrice": 0,
+            "releaseDate": "2024-12-17T21:23:00Z",
+            "collectionExplicitness": "notExplicit",
+            "trackExplicitness": "cleaned",
+            "trackCount": 137,
+            "trackTimeMillis": 884,
+            "country": "USA",
+            "currency": "USD",
+            "primaryGenreName": "Science Fiction",
+            "contentAdvisoryRating": "Clean",
+            "artworkUrl600": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/69/05/47/69054727-a4c6-cab6-961b-2cf5582ff031/mza_6775398164239740457.jpg/600x600bb.jpg",
+            "genreIds": [
+                "1485",
+                "26",
+                "1483",
+                "1486"
+            ],
+            "genres": [
+                "Science Fiction",
+                "Podcasts",
+                "Fiction",
+                "Comedy Fiction"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- mull app icon: a gold dip-pen nib at a writing angle, in lamplight. Full bleed:
+       Mac and iPhone round the corners themselves. Colours from Sources/App/Theme.swift. -->
+  <defs>
+    <radialGradient id="glow" cx="54%" cy="46%" r="48%">
+      <stop offset="0" stop-color="#E8C07A" stop-opacity="0.5"/>
+      <stop offset="0.6" stop-color="#D9A85B" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#D9A85B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#0B0907" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#0B0907" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F0CD8C"/>
+      <stop offset="0.5" stop-color="#E8C07A"/>
+      <stop offset="0.5" stop-color="#C99A52"/>
+      <stop offset="1" stop-color="#A97E3E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="#16120E"/>
+  <circle cx="540" cy="480" r="440" fill="url(#glow)"/>
+  <ellipse cx="430" cy="836" rx="150" ry="26" fill="url(#shadow)"/>
+  <g transform="translate(520 470) rotate(18)">
+    <path d="M0 330 C-22 250 -78 140 -118 40 C-146 -30 -150 -120 -140 -210 L-128 -320 C-60 -340 60 -340 128 -320 L140 -210 C150 -120 146 -30 118 40 C78 140 22 250 0 330 Z" fill="url(#metal)"/>
+    <path d="M-128 -320 C-60 -340 60 -340 128 -320 L132 -284 C60 -302 -60 -302 -132 -284 Z" fill="#F1E8DA" opacity="0.35"/>
+    <path d="M0 326 L0 40" stroke="#16120E" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="0" cy="22" r="26" fill="#16120E"/>
+  </g>
+</svg>

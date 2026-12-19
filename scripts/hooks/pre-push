@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Before anything reaches GitHub: never to the public repository (push-guard.sh), then the full
+# check. MULL_SKIP_CHECK=1 git push ... skips only the check; --no-verify would skip the guard too.
+TOP="$(git rev-parse --show-toplevel)"
+"$TOP/scripts/hooks/push-guard.sh" "$TOP" "${2:-}" || exit 1
+if [ "${MULL_SKIP_CHECK:-}" = 1 ]; then
+  echo "pre-push: check skipped (MULL_SKIP_CHECK=1)"
+  exit 0
+fi
+echo "pre-push: running scripts/check.sh"
+# MULL_PRE_PUSH: only committed fixtures count (an untracked one wouldn't be pushed).
+MULL_PRE_PUSH=1 exec "$TOP/scripts/check.sh"

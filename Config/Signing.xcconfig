@@ -1,0 +1,25 @@
+// Signing for every target. The team is not in the repo: set it in Config/Team.xcconfig
+// (gitignored), which scripts/set-team.sh writes:  scripts/set-team.sh ABCDE12345
+// Without it, builds that sign fail with "requires a development team" (check.sh and the
+// test scripts don't sign, so they still work).
+MULL_TEAM_ID =
+// The release bundle ID, signed only by the release team. A developer's own team signs test
+// builds under its own ID, set in Team.xcconfig (scripts/set-team.sh --bundle-id).
+MULL_BUNDLE_ID = eu.knightheaven.mull
+// iCloud sync: NO keeps the journal on the device (how mull ships until sync is tested on two
+// devices). YES signs with the iCloud entitlements and the container iCloud.<bundle ID>, which
+// the release team's App ID must have, with its CloudKit schema deployed (release checklist).
+MULL_ICLOUD = NO
+#include? "Team.xcconfig"
+
+DEVELOPMENT_TEAM = $(MULL_TEAM_ID)
+// The Mac App Group shared by the app and its Safari extension. macOS wants it prefixed with
+// the team ID. Read by both entitlements files and, through Info.plist, by StoreLocation.
+MULL_APP_GROUP = $(MULL_TEAM_ID).$(MULL_BUNDLE_ID)
+MULL_ICLOUD_CONTAINER_YES = iCloud.$(MULL_BUNDLE_ID)
+MULL_ICLOUD_CONTAINER_NO =
+MULL_ICLOUD_CONTAINER = $(MULL_ICLOUD_CONTAINER_$(MULL_ICLOUD))
+MULL_MAC_ENTITLEMENTS_NO = Sources/App/mull-macOS.entitlements
+MULL_MAC_ENTITLEMENTS_YES = Sources/App/mull-macOS-iCloud.entitlements
+MULL_IOS_ENTITLEMENTS_NO = Sources/App/mull-iOS.entitlements
+MULL_IOS_ENTITLEMENTS_YES = Sources/App/mull-iOS-iCloud.entitlements
