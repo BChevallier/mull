@@ -2,10 +2,10 @@
 
 Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)
 
-[NAME]
-[STREET AND NUMBER]
-[POSTCODE AND CITY]
-[COUNTRY]
+Cyrille Chevallier
+Artur-Landgraf-Straße 36
+96049 Bamberg
+Deutschland
 
 ## Kontakt / Contact
 
@@ -13,5 +13,5 @@ E-Mail: mull.retread451@passmail.com
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-[NAME], address as above
+Cyrille Chevallier, address as above
 
